@@ -1,0 +1,14 @@
+.env
+first-login.txt
+backups/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.db
+*.sqlite
+uploads/
+*.key
+*.pem
